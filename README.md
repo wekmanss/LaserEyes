@@ -87,6 +87,10 @@ Edit the constants at the top of `laser_eyes.py`.
 - DRM-protected video is captured as black.
 - On Windows the overlay is hidden from screen capture, so screen recorders will not show it.
 
+## Support
+
+BTC - bc1qejzp0ljq44tmqgcqp97v3y3dpfr7sc69xdnezu
+
 ## License
 
 MIT, see [LICENSE](LICENSE). MediaPipe, Qt for Python, pynput and the face model have their own licences.
