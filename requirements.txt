@@ -1,0 +1,5 @@
+mediapipe>=0.10.32,<0.11
+numpy
+mss
+PySide6
+pynput
